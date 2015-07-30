@@ -11,6 +11,6 @@ The software has the following capabilities at this point:
 
 ###Future Features
 -completely asynchronous data transmission driven by rate of change of sensor measurable parameters
-  -automagically synchronozing entities risk profiles from the server can allow for downstream monitoring and smarter use of the network
-    -one a new entity reports in, the downstream object subscribes to changes with the server, when changes occur, risk profile is automagically reloaded
--
+-automagically synchronozing entities risk profiles from the server can allow for downstream monitoring and smarter use of the network
+-when a new entity reports in, the downstream object subscribes to changes with the server, when changes occur, risk profile is automagically reloaded
+
